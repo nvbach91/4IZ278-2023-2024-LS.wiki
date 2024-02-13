@@ -19,7 +19,7 @@
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ278-2023-2024-LS
 - Klikněte na `Add file > Upload files`
 
-![image](https://user-images.githubusercontent.com/44003338/108238936-b3eae880-7149-11eb-9014-29f24bc9657d.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/f7b115f4-89ab-45be-8ba4-4ea8ec4187cc)
 
 - Přetáhněte **celou** složku `www` na nahrávací plochu
 - Ověřte si, že se nahrály všechy potřebné soubory
@@ -29,17 +29,17 @@
 - Do názvu branch napište `XNAME-cv01` viz obrázek
 - Do zprávy napište webový odkaz URL na svoji aplikaci
 
-![image](https://user-images.githubusercontent.com/44003338/108239926-a6822e00-714a-11eb-9095-127e46f4e47c.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/a41b3156-b205-48f0-98ca-b9579c7d2043)
 
 - Klikněte na `Commit changes`
 - V dalším kroku si prohlídněte nahrané soubory
 - Potom klikněte na `Create pull request`
 
-![image](https://user-images.githubusercontent.com/44003338/108240419-20b2b280-714b-11eb-8bdd-2313fe180bae.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/8d6b35b8-720c-4d26-883e-7e447f903322)
 
 - Poté bude práce řádně odevzdána. Student bude oznámen ohledně opravy v rámci Pull Requestu
 
-![image](https://user-images.githubusercontent.com/44003338/108240587-48a21600-714b-11eb-96da-f88aa7f6ac6c.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/7bfd4fec-d223-417c-a848-0cf4b2a50734)
 
 
 ## Průběh opravy 
@@ -50,9 +50,9 @@
 - Další změny v odevzdaném kódu proveďte v původních souborech a odevzdáte ještě jednou stejným způsobem (ale už si nebudete vytvářet novou branch a budete nahrávat nové verze práce přímo do Vámi vytvořené branch, dokud nebude Pull Request schválen a uzavřen). 
 - **Postup**: Na domovské stránce repozitáře si **vyberete tu svoji branch**, kterou jste vytvořili pro odezvdání tohoto kódu a nahrajete si novou verzi práce kliknutím na `Add file > Upload files` a nahráním celé složky `www`
 
-![image](https://user-images.githubusercontent.com/44003338/108240863-8acb5780-714b-11eb-88ac-6b0320c5b46f.png)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/487b5d79-f0d9-4930-80e0-b662374ac8c0)
 
 ![image](https://user-images.githubusercontent.com/44003338/108241162-d41ba700-714b-11eb-9371-7e410f4b0918.png)
 
-![image](https://user-images.githubusercontent.com/44003338/108241288-f6152980-714b-11eb-9fe8-efd92f18f462.png)
+![image](https://github.com/nvbach91/4IZ278-2023-2024-LS/assets/20724910/9629f513-16e0-4496-9041-88c3056cee36)
 
