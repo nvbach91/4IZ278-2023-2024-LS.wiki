@@ -24,7 +24,7 @@
 ## Informace k semestrální práci
 - [Project Assignment](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Project-Assignment)
 - [Project Assignment Status](https://github.com/nvbach91/4IZ278-2023-2024-LS/issues)
-- termíny objahob budou ke konci semestru vypsány v InSIS
+- termín praktické objahoby projektu bude vypsán v InSIS
 
 ## Cvičení
 - viz menu vpravo
