@@ -4,7 +4,7 @@
 - https://github.com/4iz278/cviceni (06, 07, 08)
 
 ## Náplň cvičení
-- [SQL injection](https://github.com/nvbach91/4IZ278-2023-2024-LS/blob/master/www/nguv03/cv08/sql-injection.php), [příklady](https://www.w3schools.com/sql/sql_injection.asp)
+- [SQL injection](https://github.com/nvbach91/4IZ278-2023-2024-LS/blob/main/www/nguv03/cv08/sql-injection.php), [příklady](https://www.w3schools.com/sql/sql_injection.asp)
 ```php
 $minPrice = $_POST['minPrice'];
 // $minPrice = "0 OR 1 = 1; --";

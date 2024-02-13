@@ -1,9 +1,9 @@
 # Cvičení 13 - It Ain't Over 'til It's Over
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/10-mvc
-- https://github.com/4iz278/cviceni/tree/master/11-json-xml
-- https://github.com/4iz278/cviceni/tree/master/12-crud
+- https://github.com/4iz278/cviceni/tree/main/10-mvc
+- https://github.com/4iz278/cviceni/tree/main/11-json-xml
+- https://github.com/4iz278/cviceni/tree/main/12-crud
 
 ## Náplň cvičení
 - .htaccess
@@ -18,7 +18,7 @@
 - soubor pro lokalni konfiguraci Apache serveru, případně i PHP
 - konfigurace platí pro aktuální adresář a všechy pod adresáře
 - časté využití pro PHP projekty je např. znepřístupnění zdrojových souborů a konfiguračních souborů projektu tak aby je nešlo zobrazovat pomocí URL, [viz např. zde](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-eso.vse.cz)
-- příklady: [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master/www/nguv03/cv13/htaccess1), [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master/www/nguv03/cv13/htaccess2)
+- příklady: [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/main/www/nguv03/cv13/htaccess1), [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/main/www/nguv03/cv13/htaccess2)
 ```apache
 # allow indexing with +, disallow with -
 Options +Indexes
@@ -95,12 +95,12 @@ $mpdf->Output('doc.pdf');
 
 
 ## Posílání emailů
-- funkce `mail()` - viz [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master/www/nguv03/cv13/mailing/mail.php)
+- funkce `mail()` - viz [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/main/www/nguv03/cv13/mailing/mail.php)
 ```php
 mail($to, $subject, $message, $headers);
 ```
 - pro pokročilejší maily s přílohami atp. je k dispozici řada knihoven, pomocí kterých si e-mail postupně seskládáte
-  - **PHP Mailer** - viz [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master/www/nguv03/cv13/PHPMailer.php)
+  - **PHP Mailer** - viz [příklad](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/main/www/nguv03/cv13/PHPMailer.php)
     - jednoduchá, srozumitelná knihovna umožňující poslat např. HTML mail s přílohami nejen sendmailem, ale i přes SMTP server
     - pro základní použití stačí jen jeden soubor, pro komplexní instalaci využijte composer
 - Doporučeno využít SMTP služby např. GSuite, Sendgrid, Amazon SES - jsou na to knihovny

@@ -1,4 +1,4 @@
-## Cílem je dostat vaše úkoly na [master branch](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master/www/)
+## Cílem je dostat vaše úkoly na [main branch](https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/main/www/)
 - v návodu se vyskytují placeholdery:
   - `USERNAME` nahraďte svým GitHub `username`
   - `XNAME` nahraďte svým školním `xname`
@@ -16,7 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/44003338/108239499-44c1c400-714a-11eb-94bd-bb43be0ddd55.png)
 
-- Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master
+- Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ278-2023-2024-LS
 - Klikněte na `Add file > Upload files`
 
 ![image](https://user-images.githubusercontent.com/44003338/108238936-b3eae880-7149-11eb-9014-29f24bc9657d.png)

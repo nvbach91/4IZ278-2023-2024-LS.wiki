@@ -52,11 +52,11 @@ Pokud používáte nějaké slušné **vývojové prostředí**, např. [VS Code
 
 
 ### Pull Requesty
-Pokud jste spokojeni se svými změnami (po několika **commit**ech + push) a chcetete je zveřejnit na produkci (tj. na **master branch**), musíte udělat tzv. **Pull Request**, tj. požádáte správci o schválení vašich změn na produkci.
+Pokud jste spokojeni se svými změnami (po několika **commit**ech + push) a chcetete je zveřejnit na produkci (tj. na **main branch**), musíte udělat tzv. **Pull Request**, tj. požádáte správci o schválení vašich změn na produkci.
 1. Jdete na GitHub repozitář, najdete si svou **branch** a uděláte **Pull Request** ze své **branch**.
 2. Admin repozitáře dostane notifikaci, pak se na to podívá a případně schválí,
     - tj. admin udělá **review** Vašho kódu,
-        - v případě **approve** udělá **merge** Vaší **branch**e na **master branch**,
+        - v případě **approve** udělá **merge** Vaší **branch**e na **main branch**,
         - v případě **changes requested** budete muset doladit svůj **Pull Request** tím, že uděláte další úpravy, a pak zase **commit** a **push**.
 
 
@@ -76,10 +76,10 @@ Pokud jste spokojeni se svými změnami (po několika **commit**ech + push) a ch
     - **`git checkout -b BRANCH-NAME`**
 
 
-### Synchronizace s master branch
-Možná budete chtít synchronizovat svou **branch** tak, aby obsahovala to, co obsahuje master branch na GitHubu. V našem případě to není potřeba, jelikož pracujete pouze v rámci své složky/**branch**e, a to vždy samostatně. Ale pokud by bylo potřeba, tak je na to následující sekvence příkazů. **POZOR: tohle nejde vrátit zpět!**
+### Synchronizace s main branch
+Možná budete chtít synchronizovat svou **branch** tak, aby obsahovala to, co obsahuje main branch na GitHubu. V našem případě to není potřeba, jelikož pracujete pouze v rámci své složky/**branch**e, a to vždy samostatně. Ale pokud by bylo potřeba, tak je na to následující sekvence příkazů. **POZOR: tohle nejde vrátit zpět!**
 1. **`git checkout BRANCH-NAME`**
-2. **`git pull origin master`**
+2. **`git pull origin main`**
 3. **`git push`**
 
 
