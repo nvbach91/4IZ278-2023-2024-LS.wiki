@@ -5,7 +5,7 @@
     - Host name: **eso.vse.cz**
     - User name: **XNAME**
     - Password: **heslo do InSISu**
-    - Pokud se Vám to nepodaří, může to být tím, že na serveru eso nemáte založený účet, v tom případě požádejte správce o jeho založení, viz https://eso.vse.cz/faq/
+    - Pokud se Vám to nepodaří, může to být tím, že na serveru eso nemáte založený účet, v tom případě požádejte správce o jeho založení, viz https://eso.vse.cz/
 2. Zde uvidíte složku `public_html` (symlink na složku `/home/httpd/html/users/xname/`). Do této složky budete nahrávat své zdrojové kódy. 
     - např. jestli tam nahrajete složku `cv01` obsahující soubor `index.php`, tak tato stránka bude dostupná na adrese https://eso.vse.cz/~xname/cv01/
     - odpovídá to tedy tomuto path `/home/httpd/html/users/xname/cv01/index.php`
