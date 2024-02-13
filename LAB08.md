@@ -90,7 +90,7 @@ SELECT * FROM cv08_goods ORDER BY good_id DESC LIMIT 5 OFFSET 50
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv08/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
-- termín odevzdání do začátku příštího cvičení
+- termín odevzdání den před příštím cvičením
 
 ```sql
 --
