@@ -4,8 +4,8 @@
   - `XNAME` nahraďte svým školním `xname`
 
 ## Prerekvizita
-- Musíte mít právo na zápis do tohoto repozitáře, právo na zápis Vám přidělí vyučující
-- K tomu je potřeba napsat zprávu do Issue vlákna https://github.com/nvbach91/4IZ278-2023-2024-LS/issues/1
+- Musíte mít právo na zápis do tohoto repozitáře
+- Právo na zápis Vám přidělí vyučující na základě Vámi nahlášeného GitHub username v Issue https://github.com/nvbach91/4IZ278-2023-2024-LS/issues/1, viz úvodní e-mail ze začátku semestru a [tady](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki)
 
 ## Postup
 - Vytvořte si ve svém PC složku `www`, v ní složku `XNAME` a v ní složku pro práci, kterou chcete odevzdat (např. `cv01`, `cv02`, `sp`) a kódy zde ukládejte
