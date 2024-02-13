@@ -102,6 +102,7 @@ $log->warning('warning');
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv11/, https://eso.vse.cz/~xname/cv11/facebook
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
+- termín odevzdání den před příštím cvičením
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
 
