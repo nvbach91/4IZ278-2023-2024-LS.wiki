@@ -10,6 +10,7 @@
 - Nainstalovat vývojové nástroje (viz Návody)
 - Zkontrolovat účet na server eso.vse.cz a zjistit přístup do MySQL (viz Návody)
 - Založit účet na GitHub a nahlásit svůj GitHub username do [Issues](https://github.com/nvbach91/4IZ278-2023-2024-LS/issues/)
+- Poté dát akceptovat na pozvánku od GitHubu
 - Za tuto přípravnou aktivitu je 1 bod
 
 ## Návody
