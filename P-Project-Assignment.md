@@ -5,7 +5,7 @@
 ## Podrobný popis návrhu projektu
 - 2 strany návrhu v Markdown (přímo do textu Issue - naučte se psát Markdown [zde](https://www.markdownguide.org/) a [zde](https://www.markdowntutorial.com/))
   - stručný popis aplikace
-  - popis funkcionality
+  - popis funkcionalit
   - usecase diagram
   - wireframe jednotlivých stránek, výčet stránek (název, k čemu slouží)
   - architektura
@@ -46,15 +46,15 @@
 ## Doporučená "technická" témata
 - **Bezpečnostní analýza** - kryptoanalýza, šifrování, hašhování, bezpečnostní útoky, ...
 - **Dolování znalostí** z dat
-- **Generování a editace životopisů**
+- **Generování a editace dokumentů**
 
 ## Doporučená "vědecká" témata:
-- **Analýza otevřených propojených dat (Linked Open Data) na sémantickém webu**. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/)
+- Aplikace pro **Analýzu otevřených propojených dat (Linked Open Data) na sémantickém webu**. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/)
 - **Znalostní báze** založená na otevřených propojených datech, ontologiích, atd.
-- **Analýza virtuálních měn a block chainu**
-- **Analýza publikačních propojených dat**
-- **Analýza dat z Wikidata nebo DBPedia**
-- **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
+- Aplikace pro **Analýzu virtuálních měn a block chainu**
+- Aplikace pro **Analýzu publikačních propojených dat**
+- Aplikace pro **Analýzu dat z Wikidata nebo DBPedia**
+- Aplikace pro **Analýzu textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 
 ## Požadavky a omezení
 - Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon "click and play" (např. wordpress, shoptet, wix, shopify, ...)
