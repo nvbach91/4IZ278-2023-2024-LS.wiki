@@ -1,6 +1,6 @@
-# How to deploy a Laravel project on esotemp.vse.cz server
+# How to deploy a Laravel project on eso.vse.cz server
 
-In this guide, you will learn how to deploy your Laravel project on esotemp.vse.cz which is an Apache server.
+In this guide, you will learn how to deploy your Laravel project on eso.vse.cz which is an Apache server.
 
 ## Step 1 - Create a Laravel project via composer on your local machine
 ```console
@@ -14,7 +14,7 @@ $> php artisan serve
 ```
 
 ## Step 2 - Change the project .htaccess file
-- the default Laravel `.htaccess` file does not work on esotemp.vse.cz so we must modify it
+- the default Laravel `.htaccess` file does not work on eso.vse.cz so we must modify it
 - change the content of the file `~/my-project/public/.htaccess` to the following
 
 ```apacheconf
@@ -53,11 +53,11 @@ RewriteRule ^ index.php [L]
 
 
 ## Step 4 - Test your app
-- go to you app's URL, e.g. https://esotemp.vse.cz/~xname/app/
+- go to you app's URL, e.g. https://eso.vse.cz/~xname/app/
 
 ## Step 5 - Hide your project folder
 - we do not want to expose the Laravel files and any sensitive information in the `.env` file
-- currently, if anyone goes to `https://esotemp.vse.cz/~xname/my-project/.env` they will be able to view the content of this file, which is obviously dangerous
+- currently, if anyone goes to `https://eso.vse.cz/~xname/my-project/.env` they will be able to view the content of this file, which is obviously dangerous
 - to hide everything inside the `my-project` folder, create the following `.htaccess` file and upload it to that folder
 
 `~/my-project/.htaccess`

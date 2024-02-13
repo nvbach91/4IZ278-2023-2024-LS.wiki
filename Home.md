@@ -9,13 +9,13 @@
 ## Před prvním cvičením (viz úvodní e-mail)
 - Projít tuto stránku
 - Nainstalovat vývojové nástroje (viz Návody)
-- Zkontrolovat účet na server esotemp.vse.cz a zjistit přístup do MySQL (viz Návody)
+- Zkontrolovat účet na server eso.vse.cz a zjistit přístup do MySQL (viz Návody)
 - Založit účet na GitHub a nahlásit svůj GitHub username do [Issues](https://github.com/nvbach91/4IZ278-2023-2024-LS/issues/)
 - Za tuto přípravnou aktivitu je 1 bod
 
 ## Návody
 - [Vývojové nástroje - Development tools](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Development-tools)
-- [Server esotemp.vse.cz](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-esotemp.vse.cz)
+- [Server eso.vse.cz](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz)
 - [Nahrávání úkolů na GitHub přes Pull Request](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - [Hot reload](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/x-Hot-reload)
 <!---
@@ -24,7 +24,7 @@
 
 ## Informace k semestrální práci
 - [Project Assignment](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Project-Assignment)
-- [Project Assignment Status](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Project-Assignment-Status)
+- [Project Assignment Status](https://github.com/nvbach91/4IZ278-2023-2024-LS/issues)
 - termíny objahob budou ke konci semestru vypsány v InSIS
 
 ## Cvičení

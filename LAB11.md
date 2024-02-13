@@ -77,8 +77,8 @@ $log->warning('warning');
 ### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
 - Otevřete https://developers.facebook.com/ a tam si vytvořte novou aplikaci
 - Přidejte k aplikaci funkcionalitu (Product) `Facebook login` a přejděte do jejího nastavení
-- Do pole `Valid OAuth Redirect URIs` doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat parametr `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`
-- Přejděte do `Settings > Basic` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `esotemp.vse.cz`.
+- Do pole `Valid OAuth Redirect URIs` doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat parametr `code` v URL, pomocí kterého získáte `access_token`. Např. `https://eso.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`
+- Přejděte do `Settings > Basic` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `eso.vse.cz`.
 - Dále vyberte `Kategorii`, vyplňte `Contact e-mail`, odkaz do `Terms of service URL`, `Privacy Policy URL`, `User data deletion URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci do módu `Live` pomocí přepínače nahoře
 - Zde také zjistíte hodnoty `app_id` a `app_secret` pro svůj skript
 
@@ -97,10 +97,10 @@ $log->warning('warning');
 ## Domácí úkol
 - dodělat dnešní úlohy
 - Ukázkové řešení: 
-  - https://esotemp.vse.cz/~nguv03/cv11/
-  - https://esotemp.vse.cz/~nguv03/cv11/facebook/
+  - https://eso.vse.cz/~nguv03/cv11/
+  - https://eso.vse.cz/~nguv03/cv11/facebook/
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv11/, https://esotemp.vse.cz/~xname/cv11/facebook
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv11/, https://eso.vse.cz/~xname/cv11/facebook
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)

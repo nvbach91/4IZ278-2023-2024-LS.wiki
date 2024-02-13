@@ -43,7 +43,7 @@ echo 'Hello world!';
 ### Instalace FTP pro nahrávání souborů na server
 - WinSCP (Windows) https://winscp.net/eng/download.php
 - nebo Filezilla (MacOS) https://filezilla-project.org/
-- viz také návod na školní server https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-esotemp.vse.cz
+- viz také návod na školní server https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz
 
 ---
 
@@ -93,7 +93,7 @@ echo 'Hello world!';
 
 ### Instalace FTP pro nahrávání souborů na server
 - na školním PC už by měl být nainstalován [WinSCP](https://winscp.net/eng/download.php)
-- viz také návod na školní server https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-esotemp.vse.cz
+- viz také návod na školní server https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz
 
 <!---
 

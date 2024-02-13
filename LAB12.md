@@ -113,8 +113,8 @@ $> php artisan serve
 ``` 
 - nastavte připojení k lokální databázi `test` (v souboru `.env`) a načtěte všechny záznamy z tabulky `users` a vyrenderujte je na stránku v blade.
 
-## Jak nasadit projekt na server esotemp.vse.cz
-- https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-esotemp.vse.cz
+## Jak nasadit projekt na server eso.vse.cz
+- https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-eso.vse.cz
 
 
 ## Týmová práce na cvičení
@@ -125,7 +125,7 @@ $> php artisan serve
   - Když uživatel rozklikne jednu GX tak dostane ji včetně seznam SS, které se v ní nachází
   - Pro každou SS evidujte název, vesmírný 3D GPS a obrázek
   - Pro každou GX evidujte název, velikost a obrázek
-- Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na esotemp.vse.cz a dodat zdrojové kódy na GitHub
+- Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na eso.vse.cz a dodat zdrojové kódy na GitHub
 - Práce bude hodnocena 2 body pro všechny účastníky
 - Práci odevzdejte do 26.5.2023 <!-- do začátku příštího cvičení -->
   - Všechny skupiny odevzdají svou práci v Pull Requestu
@@ -137,7 +137,7 @@ $> php artisan serve
   - /models/
   - /resources/views/
   - /routes/
-- [Návod jak nahrát laravel project na server esotemp.vse.cz](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-esotemp.vse.cz)
+- [Návod jak nahrát laravel project na server eso.vse.cz](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-eso.vse.cz)
 
 ## It kinda ends here
 ![joke](https://i.imgur.com/Rpi4aoh.jpg)

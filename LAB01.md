@@ -7,9 +7,9 @@
 - princip a architektura webových aplikací
 - vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Development-tools)
 - lokální Apache server s PHP - [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Development-tools)
-- rozchození serveru **`esotemp.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-esotemp.vse.cz)
+- rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz)
 - příklad programku v PHP, `echo`, `phpinfo()`,
-- nahrávání souborů na server `esotemp.vse.cz` a [odevzdání úkolů přes Pull Request](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request),
+- nahrávání souborů na server `eso.vse.cz` a [odevzdání úkolů přes Pull Request](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request),
 - Syntaxe PHP, errory
 - Komentáře, 
 - Proměnné, 
@@ -51,9 +51,9 @@
   - Zda sháníte práci (Boolean)
 - **Zparametrizujte svou vizitku podle výše uvedených informací pomocí proměnných v PHP**.
 - Údaje na vizitce nahraďte těmito hodnotami, tj. vypište hodnoty proměnných na jejich určené místo v HTML pomocí příkazu `echo`.
-- Složku `cv01` nahrajte na server `esotemp.vse.cz`, [viz návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-esotemp.vse.cz). Vaše vizitka by pak měla být dostupná na adrese `https://esotemp.vse.cz/~xname/cv01/`.
+- Složku `cv01` nahrajte na server `eso.vse.cz`, [viz návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz). Vaše vizitka by pak měla být dostupná na adrese `https://eso.vse.cz/~xname/cv01/`.
 - Příklad řešení: 
-  - https://esotemp.vse.cz/~nguv03/cv01/
+  - https://eso.vse.cz/~nguv03/cv01/
   - https://github.com/nvbach91/4IZ278-2023-2024-LS/tree/master/www/nguv03/cv01
 - 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor
