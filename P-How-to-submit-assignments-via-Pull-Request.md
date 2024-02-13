@@ -29,7 +29,7 @@
 - Do názvu branch napište `XNAME-cv01` viz obrázek
 - Do zprávy napište webový odkaz URL na svoji aplikaci
 
-![image](https://github.com/nvbach91/nvbach91/assets/20724910/a41b3156-b205-48f0-98ca-b9579c7d2043)
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/b26c74e4-d4fb-4382-acf5-f1f2b3bb2b16)
 
 - Klikněte na `Commit changes`
 - V dalším kroku si prohlídněte nahrané soubory
