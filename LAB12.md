@@ -127,7 +127,7 @@ $> php artisan serve
   - Pro každou GX evidujte název, velikost a obrázek
 - Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na eso.vse.cz a dodat zdrojové kódy na GitHub
 - Práce bude hodnocena 2 body pro všechny účastníky
-- Práci odevzdejte do 26.5.2023 <!-- do začátku příštího cvičení -->
+- Práci odevzdejte do konce semestru (před zkouškovým obdobím)
   - Všechny skupiny odevzdají svou práci v Pull Requestu
   - Skupina Model = název PR: neo-nasa-model
   - Skupina View = název PR: neo-nasa-view
