@@ -1,4 +1,4 @@
-### Návod k použití serveru eso.vse.cz
+### Návod k používání serveru eso.vse.cz
 
 0. Přístup k serveru **eso.vse.cz** je možný pouze ze školní sítě. Pokud se připojujete z domova, musíte se přihlásit do školní VPN pomocí Cisco Any Connect, viz https://internet.vse.cz/vpn/nastaveni-vpn/
 1. Spusťte program [WinSCP/FileZilla](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Development-tools) a připojte se pomocí:

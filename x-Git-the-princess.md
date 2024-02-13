@@ -1,5 +1,5 @@
-## Použití verzovacího nástroje Git pro předmět 4IZ278
-Tento návod Vám pomůže s použitím Gitu během předmětu 4IZ278.
+## Používání verzovacího nástroje Git pro předmět 4IZ278
+Tento návod Vám pomůže s používáním Gitu během předmětu 4IZ278.
 
 ### Prerekvizita
 - Mít nainstalovaný VS Code a Git, viz [https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Development-tools](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-Development-tools)
