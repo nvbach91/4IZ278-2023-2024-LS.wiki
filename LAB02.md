@@ -37,7 +37,7 @@
 - vytvořte instance třídy `Person` pro další dvě osoby (třeba pro kamaráda, maminku, ježíška, vašeho idola, fiktivní postavy...) a uložte všechny tyto tři instance do jednoho pole
 - použijte inline `foreach` + `endforeach` pro vygenerování vizitek pro všechny vytvořené instance osob
 ---
-- dále vhodně rozdělte program na více částí, a pak použijte příkazy `include` nebo `require`, kde to dává smysl
+- dále vhodně rozdělte program na více částí (do více samostatných souborů), a pak použijte příkazy `include` nebo `require`, kde to dává smysl
   - část, kde definujete třídu `Person` (Person.php)
   - část, kde definujete pomocné funkce (utils.php)
   - část, která slouží jako začátek HTML dokumentu, tj. od `<!DOCTYPE html>` do začátku `<body>`
