@@ -41,6 +41,7 @@
 |                            | OAuth, access token, login                      |         |              |          |
 |                            | Ukládánní hesel                                 |         |              |          |
 |                            | Uživatelská oprávnění                           |         |              |          |
+|                            | Uživatelské role                                |         |              |          |
 |----------------------------|-------------------------------------------------|---------|--------------|----------|
 | Datum a čas                | Časové pásmo                                    |         |              |          |
 |                            | Formátování časových hodnot                     |         |              |          |
@@ -65,6 +66,7 @@
 |----------------------------|-------------------------------------------------|---------|--------------|----------|
 | Funkcionallity             | Generování souborů PDF                          |         |              |          |
 |                            | Posílání e-mailů                                |         |              |          |
+|                            | Oddělení ddministrační a uživatelské části      |         |              |          |
 |----------------------------|-------------------------------------------------|---------|--------------|----------|
 | Testování                  | Testovací scénáře pro manuální testování        |         |              |          |
 |                            | Dostupnost aplikace na internetu                |         |              |          |
