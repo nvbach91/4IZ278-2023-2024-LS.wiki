@@ -18,7 +18,7 @@
   - návrh databáze, tj. relační schéma databáze: logický + fyzický model databáze v diagramech
   - procesní diagram, sekvenční diagram
     - diagramy kreslete pomocí standardních notací - https://app.diagrams.net/, https://dbdiagram.io/
-  - [checklist s požadavky ke splnění v semestrální práci](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-SP-Checklist)
+  - vyplněný [checklist s požadavky ke splnění v semestrální práci](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-SP-Checklist)
 - Založte nový Issue do [Issues](https://github.com/nvbach91/4IZ278-2023-2024-LS/issues), název Issue `xname-sp`
 - **deadline pro zaslání návrhu je konec 10. týdne výuky (neděle)**
   - deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně
