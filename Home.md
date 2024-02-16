@@ -38,7 +38,7 @@
 - Stav bodů za semestr: https://dev.itake.cz/attendance/#fedcba
 
 ## Ukázkové kódy
-- Hlavní aktivita na cvičeních bude psaní a vysvětlení kódu
+- Hlavní činnost na cvičeních bude psaní a vysvětlování kódu
 - Ukázkové kódy z hodiny najdete v záložce Code > `/www/nguv03/`
 
 ## Otázky a odpovědi na GitHub Issues
