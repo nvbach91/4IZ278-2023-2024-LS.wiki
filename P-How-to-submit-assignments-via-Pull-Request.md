@@ -56,3 +56,15 @@
 
 ![image](https://github.com/nvbach91/4IZ278-2023-2024-LS/assets/20724910/9629f513-16e0-4496-9041-88c3056cee36)
 
+
+## Výmaz existujících souborů v branchi
+V případě, že potřebujete smazat nějaký soubor nebo složku ve stávajícím Pull Requestu, postupujte následovně:
+1. na domovské stránce repozitáře vyberte svoji branch,
+1. otevřete soubor nebo složku, který chcete odstranit,
+1. klikněte na ikonu koše,
+1. vyplňte důvod mazání,
+1. vyberte možnost `commit directly to the branch`,
+1. klikněte na `Commit changes`.
+
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/609701e5-b6cd-4aa5-bbbf-a92dbb03833d)
+
