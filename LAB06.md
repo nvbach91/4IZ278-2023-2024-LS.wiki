@@ -34,7 +34,8 @@
 | 16 | Wardrobe | 80.00 | 24 |
 
 ```sql
-INSERT INTO `products` (`product_id`, `name`, `price`, `category_id`) VALUES
+INSERT INTO `products` (`product_id`, `name`, `price`, `category_id`)
+VALUES
 (11, 'Lenovo E15 Laptop', '49.90', 21),
 (12, 'Harry Potter',      '60.90', 22),
 (13, 'Moby Dick',         '47.90', 22),
@@ -53,7 +54,8 @@ INSERT INTO `products` (`product_id`, `name`, `price`, `category_id`) VALUES
 | 24 | Furniture |
 
 ```sql
-INSERT INTO `categories` (`category_id`, `name`) VALUES
+INSERT INTO `categories` (`category_id`, `name`)
+VALUES
 (21, 'Computer'),
 (22, 'Book'),
 (23, 'Software'),
@@ -132,7 +134,8 @@ INSERT INTO `categories` (`category_id`, `name`) VALUES
 //   ['name' => 'Francine',     'price' => '59.90', 'img' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStvS-QHWIlsLILy-fIIGXcxlb2jUIrXNDjKXs4eLbSJt4gJKLu'],
 // ];
 
-// INSERT INTO `products` (`name`, `price`, `img`) VALUES
+// INSERT INTO `products` (`name`, `price`, `img`)
+// VALUES
 // ('Tommy Atkins', '40.90', 'https://www.mango.org/wp-content/uploads/2017/11/kent-variety.jpg'),
 // ('Ataulfo',      '61.90', 'http://elbefruit.eu/wp-content/uploads/2018/07/tommy-variety-1.jpg'),
 // ('Kent',         '48.90', 'https://media.mercola.com/assets/images/foodfacts/mango-nutrition-facts.jpg'),
