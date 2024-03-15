@@ -22,54 +22,50 @@ CREATE TABLE Users (
     Email varchar(255) 
 );
 ```
-- SQL INSERT
+- SQL INSERT (Create)
 ```sql
 INSERT INTO Users(Name, Age, Email) VALUES ('Nathan Drake', 38, 'nathan@drake.net');
 INSERT INTO Users(Name, Age, Email) VALUES ('Samuel Drake', 42, 'samuel@drake.net');
 INSERT INTO Users(Name, Age, Email) VALUES ('Elena Fisher', 34, 'elena@fisher.org');
 INSERT INTO Users(Name, Age, Email) VALUES ('Victor Sullivan', 62, 'victor@sullivan.biz');
 ```
-- SQL SELECT
+- SQL SELECT (Read)
 ```sql
 SELECT * FROM Users;
 SELECT Name, Email FROM Users;
 SELECT * FROM Users WHERE Email = 'nathan@drake.net';
 SELECT * FROM Users WHERE Age > 40;
 ```
-- SQL UPDATE
+- SQL UPDATE (Update)
 ```sql
-UPDATE Users
-SET Age = 39
-WHERE Email = 'nathan@drake.net';
+UPDATE Users SET Age = 39
+             WHERE Email = 'nathan@drake.net';
 ```
-- SQL DELETE
+- SQL DELETE (Delete)
 ```sql
 DELETE FROM Users WHERE Email = 'nathan@drake.net';
 ```
 
 ## Bodovaná samostatná práce
-- Vytvořte strukturu tříd a rozhraní pro práci s databázovým souborem. Struktura bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z souborů (příště už budeme pracovat s databází).
+- Vytvořte strukturu tříd a rozhraní pro práci s databází MySQL. Struktura tříd bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z jedné tabulky.
 
 ## Postup
-- Vytvořte rozhraní `DatabaseOperations` s operacemi:
-  - create (Create),
-  - fetch (Read),
-  - save (Update),
-  - delete (Delete), jejichž implementace bude spočívat v skutečněm čtení, vytváření, modifikaci a mazání záznamů ze souboru a také vypisování hlášek o vykonaných operací, případně s předanými parametry.
-- Vytvořte abstraktní třídu `Database` implementující toto rozhraní 
-  - s výchozími konfiguračním vlastnostmi:
-    - cesta ke složce databázových souborů
-    - přípona databázových souborů
-    - odělovač polí v databázovém souboru
-  - s magickou metodou
-    - `__construct` pro oznámení instancování konkrétní třídy
-    - `__toString` pro výpis konfiguračních parametrů
-- Vytvořte její podtřídy a naimplementujte zmíněné 4 metody ze rozhraní
-  - pro práci s uživateli `UsersDB`.
-  - pro práci produkty `ProductsDB`.
-  - pro práci s objednávkami `OrdersDB`.
+- Nadefinujte konfigurační parametry pro připojení k MySQL databázi (hostname, dbname, username, password) jako konstanty
+- Vytvořte singleton třídu se statickou metodou pro vytvoření PDO připojení k databázi
+- Dále zde vytvořte metodu pro výpis konfiguračních parametrů pro připojení k databázi
+- Vytvořte rozhraní `DatabaseOperations` s metodami:
+  - create(...) - (INSERT - Create)
+  - find(...) - (SELECT - Read)
+  - update(..., ...) - (UPDATE - Update)
+  - delete(...) - (DELETE - Delete)
+- Tyto metody budou pouze vypisovat hlášky, že něco mělo vykonat, bez skutečných volání do databáze. To budeme dělat příště (SQL dotazy a jejich spuštění).
+- Vytvořte abstraktní třídu `Database` která "implementuje" toto rozhraní
+  - s magickou metodou `__construct` jako konstruktor, kde si nastavíte připojení k databázi do proměnné
+- Vytvořte její podtřídy a naimplementujte zmíněné 4 metody ze rozhraní `DatabaseOperations`
+  - pro práci s fotbalisty `PlayersDB`.
+  - pro práci s týmy `TeamsDB`.
+  - pro práci s zápasy `MatchesDB`.
 - V neposlední řadě otestujte vaše implementace vytvářením instancí a voláním jejich metod.
-  - zavoláte třeba `create` a následně ověřte metodou `fetch`
 - ukázka řešení: https://eso.vse.cz/~nguv03/cv05/oop/15-oopdatabase.php
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv05/
