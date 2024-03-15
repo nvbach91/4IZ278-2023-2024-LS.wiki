@@ -145,8 +145,8 @@ VALUES
 
 // třída ProductsDB je definována v souboru ProductsDB.php
 $productsDB = new ProductsDB();
-// custom metoda fetchAll pošle SQL dotaz do databáze a vrátí všechny produkty z databáze
-$products = $productsDB->fetchAll();
+// custom metoda `find` pošle SQL dotaz do databáze a vrátí všechny produkty z databáze
+$products = $productsDB->find();
 
 ?>
 
@@ -182,21 +182,22 @@ $products = $productsDB->fetchAll();
   - Obrázek - `img` (text - bude to URL odkazující na nějaký obrázek na internetu).
 - Vyzkoušejte SQL dotaz `SELECT * FROM products;` v phpmyadmin.
 - Naimplementujte třídu `ProductsDB` pro práci s touto tabulkou:
-  - V konstruktoru vytvořte novou instanci PDO pro připojení k databázi.
-  - Naimplementujte vlastní metodu `fetchAll()` pro načtení všech produktů, která pošle zmíněný SQL dotaz do databáze a vrátí pole všech produktů z tabulky.
+  - V konstruktoru nadřazené abstraktní třídy získejte instanci PDO pro připojení k databázi z singleton třídy `DatabaseConnection`
+  - Naimplementujte metodu `find()` pro načtení všech produktů, která pošle zmíněný SQL dotaz do databáze a vrátí pole všech produktů z tabulky.
 ```php
 SELECT * FROM products;
 ```
-- Zavolejte tuto `fetchAll()` metodu a a výsledek volání uložte do proměnné ve vaší komponentě.
-- v této proměnné by mělo být pole se záznamy z vaší tabulky, záznamy vyrendrujte do HTML
+- Zavolejte tuto `find()` metodu a a výsledek volání uložte do proměnné ve vaší komponentě.
+- v této proměnné by mělo být pole se záznamy z vaší tabulky, z těchto záznamů vygenerujte HTML obsah
 - ====================
 - Tento postup zopakujte pro zbylé dvě komponenty (kategorie a slidy)
   - Tabulka `cv06_slides` bude mít sloupce `slide_id`, `img`, `title`.
   - Tabulka `cv06_categories` bude mít sloupce `category_id`, `number`, `name`.
-    - z těchto dat o kategoriích vyrendrujte odkazy `<a href="...">`, které obsahují URL parametr `category_id` pro zobrazování produktů dané kategorie
+    - z těchto dat o kategoriích vygenerujte odkazy `<a href="...">`, které obsahují URL parametr `category_id` pro zobrazování produktů dané kategorie
     - např.: `/index.php?category_id=21`
-    - naimplementujte metodu `fetchByCategory($category_id)` ve třídě `ProductsDB`
-    - hodnotu `$category_id` předejte do této metody a jejím zavoláním získáte produkty dané kategorie, pokud URL obsahuje tuto informaci
+    - naimplementujte metodu `findByCategory($category_id)` ve třídě `ProductsDB`
+    - hodnotu `$category_id` získejte z URL parametru přes globální objekt `$_GET`
+    - zavoláním metody findByCategory s parametrem `$caregory_id` získáte produkty dané kategorie, pokud URL obsahuje tuto informaci o kategorii, pokud ne, zobrazíte všechny produkty z tabulky
 - ====================
 - **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje (username a password) do databáze z konfiguračního souboru
 - Ukázkové řešení: https://eso.vse.cz/~nguv03/cv06/
