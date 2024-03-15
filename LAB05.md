@@ -58,7 +58,7 @@ DELETE FROM Users WHERE Email = 'nathan@drake.net';
   - find(...) - (SELECT - Read)
   - update(..., ...) - (UPDATE - Update)
   - delete(...) - (DELETE - Delete)
-- Tyto metody budou pouze vypisovat hlášky, že něco mělo vykonat, bez skutečných volání do databáze. To budeme dělat příště (SQL dotazy a jejich spuštění).
+### Tyto metody budou pouze vypisovat hlášky, že něco se mělo vykonat, bez skutečných volání do databáze. To budeme dělat příště (SQL dotazy a jejich spuštění).
 - Vytvořte abstraktní třídu `Database` která "implementuje" toto rozhraní
   - s magickou metodou `__construct` jako konstruktor, kde si nastavíte připojení k databázi do proměnné
 - Vytvořte její podtřídy a naimplementujte zmíněné 4 metody ze rozhraní `DatabaseOperations`
