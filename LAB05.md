@@ -20,7 +20,8 @@ CREATE TABLE Users (
     UserId int NOT NULL AUTO_INCREMENT,
     Name varchar(255),
     Age int,
-    Email varchar(255) 
+    Email varchar(255),
+    PRIMARY KEY(UserId)
 );
 ```
 - SQL INSERT (Create)
