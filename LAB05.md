@@ -48,6 +48,28 @@ UPDATE Users SET Age = 39
 DELETE FROM Users WHERE Email = 'nathan@drake.net';
 ```
 
+## Příklad připojení k databázi
+```php
+<?php
+// pdo database connection example
+
+const DB_HOSTNAME = 'localhost';
+const DB_DATABASE = 'starwars';
+const DB_USERNAME = 'root';
+const DB_PASSWORD = '';
+
+$pdo = new PDO(
+    'mysql:host=' . DB_HOSTNAME . ';dbname=' . DB_DATABASE,
+    DB_USERNAME,
+    DB_PASSWORD
+);
+
+$statement = $pdo->prepare("SELECT * FROM characters WHERE 1");
+$statement->execute();
+$characters = $statement->fetchAll(PDO::FETCH_ASSOC);
+?>
+```
+
 ## Bodovaná samostatná práce
 - Vytvořte strukturu tříd a rozhraní pro práci s databází MySQL. Struktura tříd bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z jedné tabulky.
 
