@@ -14,6 +14,8 @@
 - OOP **polymorfismus**
 - OOP magické metody
 - phpmyadmin
+  - http://localhost/phpmyadmin
+  - https://eso.vse.cz/myadmin ([VPN required](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz))
 - SQL CREATE TABLE
 ```sql
 CREATE TABLE Users (
