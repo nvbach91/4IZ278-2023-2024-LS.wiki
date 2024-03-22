@@ -55,10 +55,10 @@ DELETE FROM Users WHERE Email = 'nathan@drake.net';
 <?php
 // pdo database connection example
 
-const DB_HOSTNAME = 'localhost';
-const DB_DATABASE = 'starwars';
-const DB_USERNAME = 'root';
-const DB_PASSWORD = '';
+const DB_HOSTNAME = 'localhost'; // pokud MySQL bezi na stejnem serveru jako PHP tak 'localhost'
+const DB_DATABASE = 'starwars';  // nazev databaze, viz http://localhost/phpmyadmin, nebo https://eso.vse.cz/myadmin, viz wiki https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz
+const DB_USERNAME = 'root';      // username, pro lokalni server je to 'root', pro server eso je to vas 'xname'
+const DB_PASSWORD = '';          // password, pro lokalni server je to 'root', pro server eso je to viz wiki https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-eso.vse.cz
 
 $pdo = new PDO(
     'mysql:host=' . DB_HOSTNAME . ';dbname=' . DB_DATABASE,
