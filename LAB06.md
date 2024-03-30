@@ -111,7 +111,7 @@ VALUES
 
 ## Návod
 - V phpmyadmin nastavte svou databázi tak, aby měla vždy charset `utf8mb4` a collation `utf8mb4_unicode_ci` pro zajištění správného zobrazení dat.
-- Stáhněte si Bootstrap HTML šablonu pro e-shop https://github.com/BlackrockDigital/startbootstrap-shop-homepage
+- Stáhněte si Bootstrap HTML šablonu pro e-shop https://github.com/StartBootstrap/startbootstrap-shop-homepage/blob/v4.3.0/dist/index.html
 - Z ní vystřihněte části produkty, kategorie, slider a umístěte je do samostatných souborů, např. ProductDisplay.php, CategoryDisplay.php, SlideDisplay.php.
 - ====================
 - V části produkty zparametrizujte název, cenu a obrázek, tj. nahraďte příslušné placeholdery s PHP bloky kódu.
