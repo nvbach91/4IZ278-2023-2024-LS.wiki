@@ -7,7 +7,7 @@
 - local authentication
 ![hash](https://user-images.githubusercontent.com/20724910/55518332-e681ba00-5673-11e9-9d40-39959da23425.png)
 - hašovací funkce, hašování a osolení hesel při registraci
-- rainbow table
+- [rainbow table](https://en.wikipedia.org/wiki/Rainbow_table)
 - autentizace - zjištění totožnosti uživatele
 - autorizace - rozlišení rolí uživatelů
 - datum a čas: 
