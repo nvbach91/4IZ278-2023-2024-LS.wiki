@@ -23,8 +23,8 @@
 
 ![image](https://github.com/nvbach91/4IZ278-2023-2024-LS/assets/20724910/7eed1e88-648e-494c-9a97-53cd6d2cdbc3)
 
-- Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě.
-- Při ukládání uživatele z registrace defaultně přidejte stupeň oprávnění `1` (běžný uživatel)
+- Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě pomocí funkce `password_hash`.
+- Při ukládání uživatele z registrace defaultně nastavte stupeň oprávnění `privilege` na `1` (běžný uživatel)
 - Zaregistrujte se několik krát a ručně v phpmyadmin u jednoho z nich změňte stupeň oprávnění `privilege` na `2` (manažer) a u jednoho dalšího nastavte hodnotu `3` (administrátor)
 - Vytvořte stránku pro přihlášení pomocí emailu a hesla. Heslo zde porovnáte s hashem pomocí funkce `password_verify`. Po přihlášení přesměrujte uživatele na hlavní stránku.
 - Vytvořte potřebné stránky pro testování následujících požadavků, nebo použijte stránky z předchozího domácího úkolu (registration.php, update-item.php, remove-item.php, create-item.php)
