@@ -75,15 +75,15 @@ SELECT * FROM cv08_goods ORDER BY good_id DESC LIMIT 5 OFFSET 50
 - Vytvořte soubor `logout.php`, kde zneplatníte cookie `name` tím, že jeho dobu vypršení nastavíte na současný moment. Poté přěsměrujte uživatele na hlavní stránku.
 - V souboru `index.php` u generování zboží přidejte link na soubor `buy.php` s parametrem `good_id` zboží.
 - Vytvořte soubor `buy.php`, kde nastartujete `session`. Zjistěte hodnotu `good_id` zboží a zkontrolujte v databázi, zda toto zboží existuje. Pokud ano uložte ho do košík `cart` v rámci proměnné `$_SESSION`, jinak vypište error. Poté přesměrujte uživatele na stránku `cart.php`
-- Vytvořte stránku `cart.php`, kde si přečtěte všechny `good_id` zboží a podle nich načtěte záznamy zboží z databáze a vypište je do košíku.
+- Vytvořte stránku `cart.php`, kde si ze `$_SESSION` přečtete všechny `good_id` zboží a podle nich načtete záznamy zboží z databáze a vypište je do košíku.
 - V rámci každého zboží v košíku umístěte odkaz na soubor `remove-item.php` s parametrem `good_id` zboží.
-- Vytvořte soubor `remove-item.php`, kde odstraníte předanou hodnotu `good_id` z proměnné `$_SESSION` a přesměrujte uživatele zpět na stránku `cart.php`
+- Vytvořte soubor `remove-item.php`, kde odstraníte předanou hodnotu `good_id` ze `$_SESSION` a přesměrujte uživatele zpět na stránku `cart.php`
 
 - Vytvořte soubor `create-item.php`, kde bude formulář na vytváření nového zboží do katalogu. Po odeslání formuláře zpracujte vstupní data a uložte nový zbožní záznam do databáze pomocí SQL příkazu `INSERT`. Na hlavní stránce umístěte jeden odkaz na tuto stránku.
 
-- Vytvořte soubor `edit-item.php`, kde bude formulář na editace existujícího zboží v katalogu. Zde si načtěte zboží podle `good_id` do formuláře. Po editaci a odeslání formuláře zpracujte vstupní data a uložte záznam do databáze pomocí SQL příkazu `UPDATE` a přesměrujte uživatele zpět na tuto stránku s hláškou o úspěšnosti editace.
-- Vytvořte soubor `delete-item.php`, kde budete odebírat zboží z katalogu podle `good_id`. Použijte SQL příkaz `DELETE` a přesměrujte uživatele zpět na hlavní stránku.
-- Vytvořte příslušné odkazy na tyto dvě stránky u jednotlivých produktů na hlavní stránce.
+- Vytvořte soubor `edit-item.php`, kde bude formulář pro editaci existujícího zboží v katalogu. Zde si načtete zboží podle `good_id` do formuláře. Po editaci a odeslání formuláře zpracujte vstupní data a uložte záznam do databáze pomocí SQL příkazu `UPDATE` a přesměrujte uživatele zpět na tuto stránku s hláškou o úspěšnosti editace.
+- Vytvořte soubor `delete-item.php`, kde budete mazat zboží z katalogu podle `good_id`. Použijte SQL příkaz `DELETE` a přesměrujte uživatele zpět na hlavní stránku.
+- Vytvořte příslušné odkazy na tyto dvě stránky `edit-item.php` a `delete-item.php` u jednotlivých produktů na hlavní stránce.
 
 ## That's all folks
 - Ukázkové řešení: https://eso.vse.cz/~nguv03/cv08/
