@@ -4,6 +4,7 @@
 - https://github.com/4iz278/cviceni (08, 09)
 
 ## Náplň cvičení
+- volání na externí datovou API - get JSON
 - víceuživatelský přístup k datům (DBMS concurrency control) - kdy a jak zamykat modifikace záznamů v DB
 - composer a načtení knihoven
   - https://getcomposer.org/doc/00-intro.md#installation-windows
