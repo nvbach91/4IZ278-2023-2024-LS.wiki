@@ -13,6 +13,11 @@
   - ~~https://github.com/facebook/php-graph-sdk~~
   - https://github.com/janu-software/facebook-php-sdk
 
+## Integrace externích dat
+![image](https://github.com/nvbach91/4IZ278-2023-2024-LS/assets/20724910/de62379c-fb7e-45a8-8e99-22625c7966ff)
+
+- příklady externích API:
+  - https://jsonplaceholder.typicode.com/
 
 ## Bodovaná samostatná práce
 - Naimplementujte oba typy zamykání updatu produktů nebo kategorií dle popisu níže (RDMS concurrency control).
