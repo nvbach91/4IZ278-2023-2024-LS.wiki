@@ -240,7 +240,7 @@ Route::get('/todos', function () {
 </form>
 ```
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/a6301e2c-eeda-49b9-a6b5-e417228d8988)
-- tento `id zaznamu` zjistime na serveru jako parametr metody `TodoListController::deleteTodo` do niz byla predana z `Route::delete(...)`
+- tento `id zaznamu` zjistime na serveru jako parametr metody `TodoListController::deleteTodo` do niz byl tento id predan z `Route::delete(...)`
 ```php
 // /routes/web.php
 Route::delete('/todo/{id}', [TodoListController::class, 'deleteTodo'])->name('deleteTodo');
