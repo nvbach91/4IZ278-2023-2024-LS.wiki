@@ -139,7 +139,7 @@ return view('profile')->with(['key1' => 'value1', 'key2' => 'value2']);
 
 ### Todo aplikace
 - Popis aplikace: v aplikaci bude možné vytvářet záznamy todo s názvem a stavu dokončení, každé todo lze odstranit, označit jako dokončené, vrátit do nedokončeného stavu.
-- Zdrojový kód této aplikace najdete [zde](https://github.com/nvbach91/4IZ278-2023-2024-LS/commit/e570655d85d586c3894179dcd48de983c017a122#diff-3cce1fd40f70f00ef83d489c7a732debdd13b1f12f8b80f26631aa17bb9638fd) (pouze změny oproti výchozímu kódu, který byl vygenerován Laravelem)
+- Zdrojový kód této aplikace najdete [zde](https://github.com/nvbach91/4IZ278-2023-2024-LS/commit/a2a868c0335d49668dd9bed9dc80c5d35929a09d) (pouze změny oproti výchozímu kódu, který byl vygenerován Laravelem)
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/4bcce218-9aad-41ec-9a04-afded394f01a)
 #### Databaze - pripojeni, Model, migrace
