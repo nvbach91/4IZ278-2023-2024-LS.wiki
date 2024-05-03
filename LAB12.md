@@ -206,7 +206,7 @@ SESSION_DRIVER=file
 ```php
 namespace  App\Http\Controllers;
 use App\Http\Controllers\Controller;
-use App\Http\Requests\TodoRequest;
+use Illuminate\Http\Request;
 use App\Models\Todo;
 
 class  TodoListController extends Controller {
@@ -288,7 +288,7 @@ Route::get('/todos', function () {
 ```
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/a6301e2c-eeda-49b9-a6b5-e417228d8988)
 
-- tento `id zaznamu` zjistíme na serveru jako parametr metody `TodoListController::deleteTodo` do níž byl tento id předan z routu `Route::delete(...)` - všimněte si syntaxi URL routu, konkrétně proměnné části `{id}`
+- tento `id zaznamu` zjistíme na serveru jako parametr metody `TodoListController::deleteTodo` do níž byl tento id předán z routu `Route::delete(...)` - všimněte si syntaxi URL routu, konkrétně proměnné části `{id}`
 ```php
 // /routes/web.php
 Route::delete('/todo/{id}', [TodoListController::class, 'deleteTodo'])->name('deleteTodo');
@@ -334,6 +334,41 @@ public function unfinishTodo($id) {
 }
 ```
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/0253cf1d-195e-4d02-a0cc-bc9a4ff57168)
+
+#### Validace vstupu
+- pokud input necháme prázdný a formulář odešleme, dostaneme chybu
+```
+SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'title' cannot be null
+```
+- musíme definovat, že title je pro routu POST `/todo` povinným parametrem a v případě jeho absence se musí vypisovat chybu, k tomu si vytvoříme `Request` třídu `TodoRequest` spuštěním příkazu `php artisan make:request TodoRequest` a tím se nám vytvoří nový soubor `/app/Http/Requests/TodoRequest.php`
+- v této třídě nalezneme 3 metody
+  - metoda `authorize()` pro autentizaci (`true` = uspěšná autentizace, `false` = neúspěšná autentizace), nastavíme proto návratovou hodnotu na `true` a tím říkáme, že tento požadavek nevyžaduje autentizaci
+  - metoda `rules()` vrací pole pravidel, které popisují parametry požadavku, zde přidáme dvojici `'title' => 'required|string|max:32'` a tím říkáme, že požadavek má povinnou textovou hodnotu `title` a maximální délka tohoto textu je 32 znaků
+  - metoda `messages()` slouží jako překlad chyb, to této metody můžeme napsat něco jako:
+```php
+public  function  messages() {
+  return [
+	'title.required' => 'Missing title',
+	'title.string' => 'Invalid title format',
+	'title.max' => 'Title exceeded max length of 32 characters',
+  ];
+}
+```
+- Třídu `TodoRequest` použijeme v souboru `TodoListController.php` následovně:
+```php
+use App\Http\Requests\TodoRequest;
+...
+public  function  saveTodo(TodoRequest  $request) {
+  ...
+}
+```
+- Pokud by došlo k porušení definovaných pravidel požadavku (server dostane požadavek bez hodnoty `title`, v blade šabloně dostaneme objekt s chybami, které můžeme pak vypsat do HTML
+```php
+@if($errors->has('title'))
+  <p style="background-color: red">{{  $errors->first('title') }}</p>
+@endif
+```
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/7a4438dc-008f-4c9a-b999-2594158d8b7a)
 
 ## Jak nasadit projekt na server eso.vse.cz
 - https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-eso.vse.cz
