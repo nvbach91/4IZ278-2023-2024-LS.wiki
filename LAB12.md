@@ -203,7 +203,7 @@ SESSION_DRIVER=file
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/aab66052-e00d-4b93-8adf-07dcc7b43d34)
 - pokud potrebujeme zmenit databazovou strukturu tak jen zmenime tyto migracni soubory podle potreby a pote resetujeme databazi a zaroven znovu migrujeme strukturu pomoci prikazu `php artisan migrate:fresh`
-- POZOR: na serveru eso nelze spustit prikazy, proto pro nastaveni databazove tabulky pouzijte metodu export/import do SQL z lokalni databaze na produkcni databazi
+- POZOR: spouštět příkazy na serveru eso je složité, proto pro nastaveni databazove tabulky pouzijte metodu export/import do SQL z lokalni databaze na produkcni databazi
 
 #### Controller
 - pro veškerou logiku ovládání modelu používáme tzv. controllery
