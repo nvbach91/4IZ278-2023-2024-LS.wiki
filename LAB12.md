@@ -242,6 +242,17 @@ Route::get('/todos', function () {
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/a6301e2c-eeda-49b9-a6b5-e417228d8988)
 - tento `id zaznamu` zjistime na serveru jako parametr metody `TodoListController::deleteTodo` do niz byla predana z `Route::delete(...)`
 ```php
+// /routes/web.php
+Route::delete('/todo/{id}', [TodoListController::class, 'deleteTodo'])->name('deleteTodo');
+
+// /app/Http/Controllers/TodoListController.php
+public function deleteTodo($id) {
+    Todo::where('id', $id)->delete();
+    return redirect('todos');
+}
+```
+- obdobne postupujeme pro zmenu hodnoty `finished` zaznamu, akorat pouzijeme HTTP metodu PUT v route a v metodach `finishTodo` a `unfinishTodo` 
+```php
 // /resources/views/todos.blade.php
  @if($todo->finished == 1)
     <form method="POST" action="{{ route('unfinishTodo', $todo->id) }}">
@@ -255,17 +266,6 @@ Route::get('/todos', function () {
     </form>
 @endif
 
-// /routes/web.php
-Route::delete('/todo/{id}', [TodoListController::class, 'deleteTodo'])->name('deleteTodo');
-
-// /app/Http/Controllers/TodoListController.php
-public function deleteTodo($id) {
-    Todo::where('id', $id)->delete();
-    return redirect('todos');
-}
-```
-- obdobne postupujeme pro zmenu hodnoty `finished` zaznamu, akorat pouzijeme HTTP metodu PUT v route a v metodach `finishTodo` a `unfinishTodo` 
-```php
 // /routes/web.php
 Route::put('/todo/{id}/finish', [TodoListController::class, 'finishTodo'])->name('finishTodo');
 Route::put('/todo/{id}/unfinish', [TodoListController::class, 'unfinishTodo'])->name('unfinishTodo');
