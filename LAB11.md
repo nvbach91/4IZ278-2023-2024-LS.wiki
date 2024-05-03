@@ -48,10 +48,11 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
 - Instalace 
   - https://getcomposer.org/doc/00-intro.md#installation-windows
   - https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
+- v konfiguračním souboru PHP `C:\xampp\php\php.ini` povolíme `;extension=zip` => `extension=zip`
 - Vytvořte složku a otevřete ji v příkazovém řádku
 - Zadejte `composer init` a vyplňte údaje pro projekt
 - Prohlídněte obsah souboru `composer.json`
-- Najděte n2jakou knihovnu např. `monolog` na portálu https://packagist.org/ a načtěte ji do projektu pomocí příkazu `composer require monolog/monolog`
+- Najděte nějakou knihovnu např. `monolog` na portálu https://packagist.org/ a načtěte ji do projektu pomocí příkazu `composer require monolog/monolog`
 - Prohlídněte obsah souboru `composer.json`
 - Načtěte knihovnu monolog do php stránky použijte ji následovně
 
