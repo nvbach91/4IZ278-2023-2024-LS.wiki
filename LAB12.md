@@ -105,11 +105,11 @@ URL: https://example.com/users/profile/1
 ```
 
 ## Návod k rozchození Laravel projektu
-- Nainstalujte si Laravel framework pomocí composer, vytvořte nový Laravel projekt a spusťte ho
+- Nainstalujte si Laravel framework (POZOR: musí to být verze 10.3.3) pomocí composer, vytvořte nový Laravel projekt a spusťte ho
 ```bash
 $> mkdir cv12
 $> cd cv12
-$> composer create-project laravel/laravel todo-app
+$> composer create-project laravel/laravel:10.3.3 todo-app
    // ... Installation in progress ...
 $> cd todo-app
 $> php artisan serve
@@ -169,6 +169,7 @@ DB_PASSWORD=
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/aab66052-e00d-4b93-8adf-07dcc7b43d34)
 - pokud potrebujeme zmenit databazovou strukturu tak jen zmenime tyto migracni soubory podle potreby a pote resetujeme databazi a znovu migrujeme strukturu pomoci prikazu `php artisan migrate:fresh`
+- POZOR: na serveru eso nelze spustit prikazy, proto pro nastaveni databazove tabulky pouzijte metodu export/import SQL a nezapomente zmenit udaje na pripojeni k databazi (nazev databaze bude vas XNAME)
 
 #### Controller
 - vytvoříme `TodoListController` pomocí prikazu `php artisan make:controller TodoListController` tim se nam vytvori novy soubor `/app/Http/Controllers/TodoListController.php` kde najdeme tridu `TodoListController` v ramci ktere budeme implementovat metody pro ovladani modelu
@@ -319,9 +320,9 @@ public function unfinishTodo($id) {
 ## Domácí úkol
 - dodělat todolist aplikaci
 - Ukázkové řešení: 
-  - https://eso.vse.cz/~nguv03/cv12/todoapp
+  - https://eso.vse.cz/~nguv03/cv12-todoapp
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv12/todoapp
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv12-todoapp
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání den před příštím cvičením
 
