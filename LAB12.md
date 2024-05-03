@@ -129,7 +129,7 @@ $> php artisan serve
 }
 ```
 - a poté spustíme příkaz `composer update` a dostaneme downgrade některých balíčků a projekt bude kompatibilní s PHP v8.1.20:
-```perl
+```ruby
 Package operations: 0 installs, 4 updates, 0 removals
   - Downgrading symfony/string (v7.0.7 => v6.4.7): Extracting archive
   - Downgrading symfony/css-selector (v7.0.7 => v6.4.7): Extracting archive
