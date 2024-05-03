@@ -112,11 +112,14 @@ URL: https://example.com/users/profile/1
 ```bash
 $> mkdir cv12
 $> cd cv12
-$> composer create-project laravel/laravel:10.3.3 todo-app
+$> composer create-project laravel/laravel:10.3.3 todoapp
    // ... Installation in progress ...
-$> cd todo-app
+$> cd todoapp
 $> php artisan serve
 ``` 
+- po instalaci se nám vygeneruje defaultní Laravel projekt, jehož struktura vypadá následovně:
+
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/99c4440c-df70-45d6-9395-d9cb8f2ca292)
 
 ### Kompatibilita na serveru eso.vse.cz
 - na serveru eso.vse.cz běží PHP verze 8.1.20, přitom některé dependencies Laravelu vyžadují PHP 8.2+
