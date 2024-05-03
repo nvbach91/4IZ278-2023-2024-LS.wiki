@@ -316,5 +316,14 @@ public function unfinishTodo($id) {
 
 - [Návod jak nahrát Laravel project na server eso.vse.cz](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-deploy-Laravel-on-eso.vse.cz)
 
+## Domácí úkol
+- dodělat todolist aplikaci
+- Ukázkové řešení: 
+  - https://eso.vse.cz/~nguv03/cv12/todoapp
+- 1 bod dostanete až po 
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv12/todoapp
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
+- termín odevzdání den před příštím cvičením
+
 ## It kinda ends here
 ![joke](https://i.imgur.com/Rpi4aoh.jpg)
