@@ -105,7 +105,7 @@ URL: https://example.com/users/profile/1
 ```
 
 ## Návod k rozchození Laravel projektu
-- Nainstalujte si Laravel framework (POZOR: musí to být verze 10.3.3) pomocí composer, vytvořte nový Laravel projekt a spusťte ho
+- Nainstalujte si Laravel framework (POZOR: musí to být verze 10.3.3, protože Laravel 11 potřebuje PHP 8.2 a na serveru eso je PHP v8.1) pomocí composer, vytvořte nový Laravel projekt a spusťte ho
 ```bash
 $> mkdir cv12
 $> cd cv12
