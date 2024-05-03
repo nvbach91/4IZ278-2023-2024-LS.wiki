@@ -1,4 +1,5 @@
 
+
 # Cvičení 12 - Such pattern, much intel, wow!
 
 ## Povinná četba (na doma)
@@ -105,7 +106,7 @@ URL: https://example.com/users/profile/1
 ```
 
 ## Návod k rozchození Laravel projektu
-- Nainstalujte si Laravel framework (POZOR: musí to být verze 10.3.3, protože Laravel 11 potřebuje PHP 8.2 a na serveru eso je PHP v8.1) pomocí composer, vytvořte nový Laravel projekt a spusťte ho
+- Nainstalujte si Laravel framework (POZOR: musí to být verze 10.3.3, protože Laravel 11 potřebuje PHP 8.2 a na serveru eso je PHP v8.1.20) pomocí composer a vytvořte nový Laravel projekt a spusťte ho
 ```bash
 $> mkdir cv12
 $> cd cv12
@@ -114,10 +115,31 @@ $> composer create-project laravel/laravel:10.3.3 todo-app
 $> cd todo-app
 $> php artisan serve
 ``` 
-#### Vytvoření view a vygenerování HTML obsahu včetně dat
--  nyní otevřeme stránku `http://localhost:8000` - jedná se o vzor stránky v Laravelu, jejíž zdrojový kód najdeme ve složce `/resources/welcome.blade.php`
+
+### Kompatibilita na serveru eso.vse.cz
+- na serveru eso.vse.cz běží PHP verze 8.1.20, přitom některé dependencies Laravelu vyžadují PHP 8.2+
+- můžeme však donutit composer aby nainstaloval kompatibilní verze dependencies tak, že do souboru `/composer.json` pod `"config"` přidáme položku
+```json
+"config": {
+  ...
+  "platform": {
+    "php": "8.1.20"
+  }
+}
+```
+- a poté spustíme příkaz `composer update` a dostaneme downgrade některých balíčků a projekt bude kompatibilní s PHP v8.1.20:
+```perl
+Package operations: 0 installs, 4 updates, 0 removals
+  - Downgrading symfony/string (v7.0.7 => v6.4.7): Extracting archive
+  - Downgrading symfony/css-selector (v7.0.7 => v6.4.7): Extracting archive
+  - Downgrading symfony/event-dispatcher (v7.0.7 => v6.4.7): Extracting archive
+  - Downgrading symfony/yaml (v7.0.7 => v6.4.7): Extracting archive
+```
+
+### Vytvoření view a vygenerování HTML obsahu včetně dat
+-  nyní otevřeme stránku `http://localhost:8000` - jedná se o vzorovou stránku od Laravelu, jejíž zdrojový kód najdeme ve složce `/resources/welcome.blade.php`
 - tento soubor promažeme a nahradíme vlastním HTML obsahem, např. stránka s nadpisem `Welcome` poté stránku v prohlížeči znovu načteme pomocí F5
-- vytvoříme další stránku `/resources/profile.blade.php` s nadpisem `Profile` a aby tato stránka byla přístupná, musíme ji vystavit jako URL v souboru `/routes/web.php` přidáním následujícího kódu
+- vytvoříme další stránku `/resources/profile.blade.php` s nadpisem `Profile` a aby tato stránka byla přístupná, musíme ji vystavit jako URL v router souboru `/routes/web.php` přidáním následujícího kódu
 ```php
 // add a GET route /profile and return the profile view /resources/profile.blade.php
 Route::get('/profile', function () {
@@ -135,25 +157,32 @@ return view('profile')->with(['key1' => 'value1', 'key2' => 'value2']);
 <div>{{ $key2 }}</div>
 ```
 - stránku včetně předných dat ověřte znonunačtením stránky `Profile`
-- jako procvičení si vytvořte další stránky a vystavte je pod vhodnými URL
+  - je zřejmé, že v praxi nebudou data takto staticky v kódu - je potřeba je získat z databáze a pak je předat do views
+- jako procvičení si vytvořte další stránku např. `/resources/shop.blade.php` a vystavte je pod vhodným URL
 
 ### Todo aplikace
-- Popis aplikace: v aplikaci bude možné vytvářet záznamy todo s názvem a stavu dokončení, každé todo lze odstranit, označit jako dokončené, vrátit do nedokončeného stavu.
+- **Popis aplikace**: v aplikaci bude možné vytvářet záznamy todo s názvem a stavu dokončení, každé todo lze odstranit, označit jako dokončené, vrátit do nedokončeného stavu.
 - Zdrojový kód této aplikace najdete [zde](https://github.com/nvbach91/4IZ278-2023-2024-LS/commit/a2a868c0335d49668dd9bed9dc80c5d35929a09d) (pouze změny oproti výchozímu kódu, který byl vygenerován Laravelem)
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/4bcce218-9aad-41ec-9a04-afded394f01a)
+
 #### Databaze - pripojeni, Model, migrace
 - pro tuto aplikaci budeme pouzivat databazi MySQL, takze spustime databazi v XAMPP, vytvorime novou databazi s nazvem `todolist` a pote v Laravel projektu nastavime udaje propojeni k databazi v souboru `/.env`
 ```env
+# set the database connection parameters
+# don't forget to change to production parameters when deploying
 DB_CONNECTION=mysql
 DB_HOST=localhost
 DB_PORT=3306
 DB_DATABASE=todolist
 DB_USERNAME=root
 DB_PASSWORD=
+
+# change the session mechanism to use file instead of database
+SESSION_DRIVER=file
 ```
-- nyni potrebujeme vytvorit tabulku a jeji strukturu kam budeme ukladat todo zaznamy, toto muzeme udelat klasicky v phpmyadmin, nicmene Laravel umoznuje lepsi zpusob definice databazove struktury pomoci tzv. `migrations` kde muzeme strukturu definovat v PHP kodu a pote ji aplikovat v databazi
-  - spustime prikaz `php artisan make:model Todo -m` a vytvorime model, resp. tridu `Todo` (pro tabulku `todos`) v souboru `/app/Models/Todo.php` a k ni i migracni soubor `/database/migrations/YYYY_MM_DD_HHMMSS_create-todos_table.php` v ramci ktereho budeme definovat jednotlive sloupce tabulky 
+- nyni potrebujeme v databazi vytvorit tabulku a jeji strukturu kam budeme ukladat todo zaznamy, toto muzeme udelat klasicky klikanim v phpmyadmin, nicmene Laravel umoznuje lepsi zpusob definice databazove struktury pomoci tzv. `migrations` kde muzeme strukturu definovat v PHP kodu a pote ji aplikovat v databazi
+  - spustime prikaz `php artisan make:model Todo -m` a tim vytvorime model, resp. tridu `Todo` (pro tabulku `todos`) v souboru `/app/Models/Todo.php` a k ni i migracni soubor `/database/migrations/YYYY_MM_DD_HHMMSS_create-todos_table.php` v ramci ktereho budeme definovat jednotlive sloupce tabulky 
   - v metode `up()` uvedeme jake sloupce potrebujeme v tabulce `todos`
 ```php
  public function up(): void {
@@ -168,17 +197,19 @@ DB_PASSWORD=
 - spustime migraci prikazem `php artisan migrate` a po jeho provedeni se podivame do phpmyadmin a zjistime, ze tabulka `todos` je vytvorena s nasimi pozadovanymi sloupci
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/aab66052-e00d-4b93-8adf-07dcc7b43d34)
-- pokud potrebujeme zmenit databazovou strukturu tak jen zmenime tyto migracni soubory podle potreby a pote resetujeme databazi a znovu migrujeme strukturu pomoci prikazu `php artisan migrate:fresh`
-- POZOR: na serveru eso nelze spustit prikazy, proto pro nastaveni databazove tabulky pouzijte metodu export/import SQL a nezapomente zmenit udaje na pripojeni k databazi (nazev databaze bude vas XNAME)
+- pokud potrebujeme zmenit databazovou strukturu tak jen zmenime tyto migracni soubory podle potreby a pote resetujeme databazi a zaroven znovu migrujeme strukturu pomoci prikazu `php artisan migrate:fresh`
+- POZOR: na serveru eso nelze spustit prikazy, proto pro nastaveni databazove tabulky pouzijte metodu export/import do SQL z lokalni databaze na produkcni databazi
 
 #### Controller
+- pro veškerou logiku ovládání modelu používáme tzv. controllery
 - vytvoříme `TodoListController` pomocí prikazu `php artisan make:controller TodoListController` tim se nam vytvori novy soubor `/app/Http/Controllers/TodoListController.php` kde najdeme tridu `TodoListController` v ramci ktere budeme implementovat metody pro ovladani modelu
 ```php
 namespace  App\Http\Controllers;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\TodoRequest;
 use App\Models\Todo;
-class  TodoListController  extends  Controller {
+
+class  TodoListController extends Controller {
 	public function saveTodo(Request $request) {
 	    $newTodo = new Todo();
 	    $newTodo->title = $request->title;
@@ -188,15 +219,20 @@ class  TodoListController  extends  Controller {
 	}
 }
 ```
-- metoda `saveTodo` bude mit za ukol vytvorit novou instanci tridy Todo a do ni ulozi nazev todo, ktery je obsazen v HTTP pozadavku, a stav todo nastavi defaultne na 0 (nedokonceno), tuto metodu budeme volat, kdyz nam prijde HTTP pozadavek, a tohle si nadefinujeme v souboru `/routes/web.php`
+- metoda `saveTodo` bude mit za ukol vytvorit novou instanci tridy Todo a do ni ulozi
+  - nazev todo, ktery je obsazen v HTTP pozadavku,
+  - stav todo nastavi defaultne na 0 (nedokonceno),
+- tuto metodu budeme volat, kdyz nam prijde HTTP pozadavek, a tohle chování si nadefinujeme v router souboru `/routes/web.php`
 ```php
 use App\Http\Controllers\TodoListController;
 ...
 Route::post('/todo', [TodoListController::class, 'saveTodo'])->name('saveTodo');
 ```
 #### View
-- vytvoříme novou stránku `todos.blade.php` kde bude formular s jednim textovym polem a tlacitkem pro odeslani formulare pomoci HTTP metody POST na URL `/todo` ktery mame definovano v `/routes/web.php`
-- v ramci elementu `form` nezapomeneme vlozit i CSRF token a v inputu nezapomeneme na atribut `name`
+- pro vygenerování konečného HTML obsahu použijeme blade šablony
+- vytvoříme novou stránku/šablonu `todos.blade.php` kde bude formular s jednim textovym polem a tlacitkem pro odeslani formulare pomoci HTTP metody POST na URL `/todo` ktery je definovan v router souboru `/routes/web.php`
+- to, na jaký URL se formulář odešle, se definuje jako hodnota atributu `action` elementu `<form>`, zde použijeme funkci `route($nazev_routu)` kde `$nazev_routu` je nazev routu definovaneho v router souboru `/routes/web.php`
+- v ramci elementu `<form>` nezapomeneme vlozit i CSRF token pomoci direktiry `@csrf` a v inputu nezapomeneme na atribut `name` abychom na serveru dostali hodnotu z tohoto inputu
 ```php
 <form method="POST" action="{{ route('saveTodo') }}">
     @csrf
@@ -204,25 +240,34 @@ Route::post('/todo', [TodoListController::class, 'saveTodo'])->name('saveTodo');
     <button>Submit</button>
 </form>
 ```
-- vystavime stranku `todos.blade.php` pod url GET `/todos` a stranku otevreme
+- vystavime stranku `todos.blade.php` pod URL GET `/todos` a stranku otevreme
 ```php
-Route::get('/todos', function () { return view('todos'); });
+Route::get('/todos', function () {
+  return view('todos');
+});
 ```
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/d769fabd-4575-47a4-80a6-bebc0214db55)
-- aplikaci vyzkousime zadanim nazvu todo do formulare a odesleme, co by se melo stat:
-  - vytvori se HTTP pozadavek POST a odesle se na URL `/todo`
-  - aplikace tento pozadavek prijme a spusti patricnou metodu `TodoListController::saveTodo` ktera dostane na argumentu datovy objekt se zadanou hodnotou z formulare
-  - provede se ukladani zaznamu do databaze, coz muzeme si overit v phpmyadmin
+
+- podíváme se na zdrojový kód HTML pomocí Ctrl+U a podíváme se na to, jak vypadá výsledný URL v atributu `action` pro odeslání formuláře
+```html
+<form method="POST" action="http://localhost:8000/todo">
+```
+- aplikaci vyzkousime zadanim nazvu todo do formulare a odesleme - co by se melo stat:
+  - vytvori se HTTP pozadavek POST a odesle se na URL POST `/todo`
+  - aplikace tento pozadavek prijme a spusti patricnou metodu `TodoListController::saveTodo` ktera dostane na argumentu datovy objekt se hodnotou `title` z inputu z formulare
+  - provede se ukladani zaznamu do databaze, coz si muzeme overit v phpmyadmin
+  - nakonec skript presmeruje uzivatele zpatky na stranku GET `/todos` pomocí funkce `redirect()`
 
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/13c745d3-9035-4b5a-8ca7-d2def4a888bc)
-- nyni zobrazime tyto zaznamy na strance `todos.blade.php` tak ze zavolame na model `Todo` a data predame do metody view
+
+- nyni zobrazime tyto todo zaznamy na strance `todos.blade.php` tak, ze zavolame metodu `Todo::all()` modelu `Todo` a vracena data predame do metody view
 ```php
 Route::get('/todos', function () {
     $todos = Todo::all();
     return view('todos')->with([ 'todos' => $todos ]);
 });
 ```
-- dale v souboru `todos.blade.php` tato data zobrazime
+- v souboru `todos.blade.php` tato data zobrazime
 ```php
 <ul>
     @foreach ($todos as $todo)
@@ -233,7 +278,8 @@ Route::get('/todos', function () {
 </ul>
 ```
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/cd915264-d4ac-4a29-959f-f85c4bb6c0fc)
-- dale pridame k jednotlivym todo tlacitko Delete v podobe elementu `form` s CSRF tokenem, metodou DELETE a nazev route `deleteTodo`, potrebujeme dodat i `id zaznamu` do metody `route()` jako druhy argument, abychom vedeli, ktery zaznam budeme mazat potom na serveru
+
+- dále přidame k jednotlivým todo jedno tlačítko Delete v podobě elementu `<form>` s CSRF tokenem, metodou DELETE a název routu `deleteTodo`, a potřebujeme dodat i `id zaznamu` do funkce `route()` jako druhý argument, abychom potom na serveru věděli, který záznam budeme odstraňovat z databáze
 ```php
 <form method="POST" action="{{ route('deleteTodo', $todo->id) }}">
     @csrf @method('DELETE')
@@ -241,7 +287,8 @@ Route::get('/todos', function () {
 </form>
 ```
 ![image](https://github.com/nvbach91/nvbach91/assets/20724910/a6301e2c-eeda-49b9-a6b5-e417228d8988)
-- tento `id zaznamu` zjistime na serveru jako parametr metody `TodoListController::deleteTodo` do niz byl tento id predan z `Route::delete(...)`
+
+- tento `id zaznamu` zjistíme na serveru jako parametr metody `TodoListController::deleteTodo` do níž byl tento id předan z routu `Route::delete(...)` - všimněte si syntaxi URL routu, konkrétně proměnné části `{id}`
 ```php
 // /routes/web.php
 Route::delete('/todo/{id}', [TodoListController::class, 'deleteTodo'])->name('deleteTodo');
@@ -252,7 +299,7 @@ public function deleteTodo($id) {
     return redirect('todos');
 }
 ```
-- obdobne postupujeme pro zmenu hodnoty `finished` zaznamu, akorat pouzijeme HTTP metodu PUT v route a v metodach `finishTodo` a `unfinishTodo` 
+- obdobně postupujeme pro změnu hodnoty `finished` todo záznamu, akorát použijeme HTTP metodu PUT v routu a v metodach `finishTodo` a `unfinishTodo` 
 ```php
 // /resources/views/todos.blade.php
  @if($todo->finished == 1)
