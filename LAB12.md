@@ -113,6 +113,8 @@ URL: https://example.com/users/profile/1
 $> composer -V
 Composer version 2.7.5 2024-05-03 16:23:40
 PHP version 8.2.12 (C:\xampp\php\php.exe)
+$> type C:\xampp\php\php.ini | findstr extension=zip
+extension=zip
 $> mkdir cv12
 $> cd cv12
 $> composer create-project laravel/laravel:10.3.3 todoapp
