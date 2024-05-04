@@ -110,6 +110,8 @@ URL: https://example.com/users/profile/1
 - POZOR: musí to být Laravel verze 10.3.3, protože Laravel 11 potřebuje PHP 8.2 a na serveru eso je pouze PHP v8.1.20
 - Před spuštením `composer` si ověřte jeho instalaci podle https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/LAB11#composer-tutorial
 ```bash
+$> composer -V
+Composer version 2.5.4 2023-02-15 13:10:06
 $> mkdir cv12
 $> cd cv12
 $> composer create-project laravel/laravel:10.3.3 todoapp
