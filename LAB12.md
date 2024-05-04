@@ -108,6 +108,8 @@ URL: https://example.com/users/profile/1
 ## Návod k rozchození Laravel projektu
 - Nainstalujte si Laravel framework pomocí `composer` a vytvořte nový Laravel projekt a spusťte ho
 - POZOR: musí to být Laravel verze 10.3.3, protože Laravel 11 potřebuje PHP 8.2 a na serveru eso je pouze PHP v8.1.20
+
+![image](https://github.com/nvbach91/nvbach91/assets/20724910/f338f24c-f82a-4ecc-82d5-c7fb1d4b93aa)
 - Před spuštením `composer` si ověřte jeho instalaci podle https://github.com/nvbach91/4IZ278-2023-2024-LS/wiki/LAB11#composer-tutorial
 ```bash
 $> composer -V
