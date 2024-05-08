@@ -120,6 +120,7 @@ extension=zip
 $> mkdir cv12
 $> cd cv12
 $> composer create-project laravel/laravel:10.3.3 todoapp
+   // nainstalujeme Laravel verzi 10.3.3 kvůli kompatibilitě s PHP v8.1.20 která je na serveru eso.vse.cz
    // ... Installation in progress ...
 $> cd todoapp
 $> php artisan serve
