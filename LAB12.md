@@ -139,7 +139,7 @@ $> php artisan serve
   }
 }
 ```
-- a poté spustíme příkaz `composer update` a dostaneme downgrade některých balíčků a projekt bude kompatibilní s PHP v8.1.20:
+- zastavíme `php artisan serve` a poté spustíme příkaz `composer update` a dostaneme downgrade některých balíčků a projekt bude kompatibilní s PHP v8.1.20:
 ```ruby
 $> composer update
 Package operations: 0 installs, 4 updates, 0 removals
@@ -148,6 +148,7 @@ Package operations: 0 installs, 4 updates, 0 removals
   - Downgrading symfony/event-dispatcher (v7.0.7 => v6.4.7): Extracting archive
   - Downgrading symfony/yaml (v7.0.7 => v6.4.7): Extracting archive
 ```
+- opět spustíme `php artisan serve` pro lokální vývoj
 
 ### Vytvoření view a vygenerování HTML obsahu včetně dat
 -  nyní otevřeme stránku `http://localhost:8000` - jedná se o vzorovou stránku od Laravelu, jejíž zdrojový kód najdeme ve složce `/resources/welcome.blade.php`
