@@ -173,7 +173,7 @@ return view('profile')->with(['key1' => 'value1', 'key2' => 'value2']);
 ```
 - stránku včetně předaných dat ověřte znovunačtením stránky `Profile`
   - je zřejmé, že v praxi nebudou data takto staticky v kódu - je potřeba je získat z databáze a pak je předat do views - tohle si ukážeme v aplikaci todo list níže
-- jako procvičení si vytvořte další stránku např. `/resources/shop.blade.php` a vystavte je pod vhodným URL
+- jako procvičení si vytvořte další stránku např. `/resources/shop.blade.php` a vystavte je pod vhodným URL route
 
 ### Todo aplikace
 - **Popis aplikace**: v aplikaci bude možné vytvářet záznamy todo s názvem a stavu dokončení, každé todo lze odstranit, označit jako dokončené, vrátit do nedokončeného stavu.
