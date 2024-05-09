@@ -222,4 +222,57 @@ $.post({
     echo json_encode(['success' => true]);
 ```
 
+## Lepší je to přes Laravel
+```php
+// /routes/api.php
+function readPresidents ($id) {
+    $presidents = [ // obviously fetch data from DB
+        [ 'id' => '1', 'name' => 'Barrack Obamama', 'job' => 'US Ex-President' ],
+        [ 'id' => '2', 'name' => 'Joe Bidenen',     'job' => 'US President'    ],
+        [ 'id' => '3', 'name' => 'Donald Trump',    'job' => 'US Ex-President' ],
+    ];
+    if ($id) { // filter if there is $id
+        return array_values(array_filter($presidents, function ($president) use ($id) {
+            return $president['id'] == $id;
+        }));
+    }
+    // otherwise return all items
+    return $presidents;
+}
+function createPresident (Request $request) {
+    // $request->name;
+    // $request->job;
+}
+function deletePresident (Request $request) {
+    // $request->id;
+}
+function updatePresident (Request $request) {
+    // $request->id;
+    // $request->name;
+    // $request->job;
+}
 
+// READ all
+Route::get('/presidents', function () {
+    return response()->json([ 'data' => readPresidents('') ]);
+});
+// READ by id
+Route::get('/presidents/{id}', function (Request $request) {
+    return response()->json([ 'data' => readPresidents($request->id) ]);
+});
+
+// CREATE
+Route::post('/presidents', function (Request $request) {
+    return createPresident($request);
+});
+
+// DELETE
+Route::delete('/presidents/{id}', function (Request $request) {
+    return deletePresident($request);
+});
+
+// UPDATE
+Route::put('/presidents/{id}', function (Request $request) {
+    return updatePresident($request);
+});
+```
