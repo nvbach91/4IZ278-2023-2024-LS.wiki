@@ -224,11 +224,13 @@ $.post({
 
 ## Lepší je to přes Laravel
 ```php
-// zakazat verifikaci CSRF tokenu
-// Laravel 11 -> /bootstrap/app.php ->withMiddleware $middleware->validateCsrfTokens(except: [...])
+// disable CSRF token verification for API routes
+// Laravel 11 -> /bootstrap/app.php ->withMiddleware $middleware->validateCsrfTokens(except: [ '/presidents/*' ])
 // Laravel 10 -> /app/Http/Middleware/VerifyCsrfToken.php
 
 // /routes/api.php
+// these functions should be methods of a Controller
+// see this tutorial: https://dev.to/rohitsondigala/creating-a-restful-api-in-laravel-a-comprehensive-guide-27oi
 function readPresidents ($id) {
     $presidents = [ // obviously fetch data from DB
         [ 'id' => '1', 'name' => 'Barrack Obamama', 'job' => 'US Ex-President' ],
