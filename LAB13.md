@@ -224,6 +224,10 @@ $.post({
 
 ## Lepší je to přes Laravel
 ```php
+// zakazat verifikaci CSRF tokenu
+// Laravel 11 -> /bootstrap/app.php ->withMiddleware $middleware->validateCsrfTokens(except: [...])
+// Laravel 10 -> /app/Http/Middleware/VerifyCsrfToken.php
+
 // /routes/api.php
 function readPresidents ($id) {
     $presidents = [ // obviously fetch data from DB
