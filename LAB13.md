@@ -231,6 +231,9 @@ $.post({
 // /routes/api.php
 // these functions should be methods of a Controller
 // see this tutorial: https://dev.to/rohitsondigala/creating-a-restful-api-in-laravel-a-comprehensive-guide-27oi
+
+use Illuminate\Http\Request;
+
 function readPresidents ($id) {
     $presidents = [ // obviously fetch data from DB
         [ 'id' => '1', 'name' => 'Barrack Obamama', 'job' => 'US Ex-President' ],
