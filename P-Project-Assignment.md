@@ -102,6 +102,8 @@
 - hotový projekt musí být odevzdán k revizi alespoň 48h před zahájením obhajoby
 - k hotovému projektu student dostane tzv. `code reviews`, podle kterých se může připravit na obhajobu
 - během obhajoby student dostane k projektu dodatečné úkoly k vyřešení na místě
+- student musí mít s sebou vlastní počítač, na kterém je projekt připraven k vývoji
+- na konci obhhajoby student odevzdá změny v projektu ještě jednou do stávajícího Pull Requestu (podle návodu) + SQL dump
 
 > Pozn. Obhajoby projektů proběhnou ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlášejí skze studijní informační systém. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě, že se bude jednat o kvalitní projekt.
 
